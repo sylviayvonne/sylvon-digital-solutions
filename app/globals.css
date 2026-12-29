@@ -18,7 +18,8 @@
   --font-display: var(--font-bricolage);
 }
 
-:root {
+/* Entire website dark theme */
+/* :root {
   --background: #0a1017;
   --foreground: #e7edf4;
   --surface: #111b26;
@@ -31,7 +32,29 @@
   --sky: #8fb3d1;
   --line: #24374a;
   --shadow: #02060a;
+} */
+
+/* entire website light theme */
+:root {
+  --background: #ffffff;
+  --foreground: #17212b;
+
+  --surface: #f5f7fa;
+  --muted-foreground: #64748b;
+
+  --primary: #1d4d73;
+  --primary-foreground: #ffffff;
+
+  --accent: #be9266;
+  --accent-foreground: #17212b;
+
+  --destructive: #c94c45;
+  --sky: #5c91b8;
+
+  --line: #e2e8f0;
+  --shadow: #94a3b8;
 }
+
 
 html {
   color-scheme: dark;
